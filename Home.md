@@ -1,1 +1,1 @@
-Welcome to the corsaire-chaparral.org wiki!
+Bienvenue à l’accueil du wiki pour le site web corsaire-chaparral.org !
